@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quieres ser mi Valentín?</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Fondos simultáneos imágenes 4-8 -->
+        <div class="background-images">
+            <img src="imgs/image4.jpg" alt="fondo 4">
+            <img src="imgs/image5.jpg" alt="fondo 5">
+            <img src="imgs/image6.jpg" alt="fondo 6">
+            <img src="imgs/image7.jpg" alt="fondo 7">
+            <img src="imgs/image8.jpg" alt="fondo 8">
+        </div>
+        
+        <!-- Fondo con corazones animados -->
+        <div class="heart-background"></div>
+        
+        <!-- Contenedor principal -->
+        <div class="main-content">
+            <!-- Decoración superior -->
+            <div class="decoration">💜💜💜</div>
+            
+            <!-- Imagen de corazón grande -->
+            <div class="big-heart">💜</div>
+            
+            <!-- Pregunta principal -->
+            <h1 id="mainQuestion">¿Quieres ser mi Valentín?</h1>
+            
+            <!-- Subtítulo con emoji -->
+            <p class="subtitle">Responde con cuidado mi amor...</p>
+            
+            <!-- Botones -->
+            <div class="button-container">
+                <button id="yesBtn" class="btn btn-yes">SÍ 💛</button>
+                <button id="noBtn" class="btn btn-no">NO :C</button>
+            </div>
+            
+            <!-- Decoración inferior -->
+            <div class="decoration">💜💜💜</div>
+        </div>
+        
+        <!-- Pantalla de éxito (oculta inicialmente) -->
+        <div id="successScreen" class="success-screen hidden">
+            <div class="success-background">
+                <img src="imgs/image3.jpg" alt="fondo éxito">
+            </div>
+            <div class="confetti-container"></div>
+            <div class="success-content">
+                <div class="celebration-hearts">💛💜💛</div>
+                <h1>¡SÍ!</h1>
+                <p>Te amo mucho mi amor</p>
+                <p>estoy muy feliz de estar contigo 💛</p>
+                <div class="heart-image-container">
+                    <img src="imgs/image.jpg" alt="Corazón">
+                </div>
+                <button onclick="location.reload()" class="btn btn-reset">Cambiar tu respuesta...</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
